@@ -1,0 +1,3012 @@
+canonical_identifier: bkk:krp/KR6v0396/v1
+canonical_location: https://kanripo.org/bkk/KR6v0396/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 高旻寺規約
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B18/B18n0098.xml
+    old_id: B18n0098
+  edition:
+    short: bkk
+editions:
+- short: 補編
+  label: 補編
+  source_xml_id: wit.orig
+- short: B
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0396_001.yaml, hash: 'sha256:72a435d6a908b96ff4e4e391850578a5bb68b0cad6033fe7078a729a4c266640'}
+  - {seq: 2, filename: KR6v0396_002.yaml, hash: 'sha256:de2ab8b892a4ac5a1e41c2db90840ce4b12e154209e108ef335fa7664149ef5b'}
+  - {seq: 3, filename: KR6v0396_003.yaml, hash: 'sha256:ffb3466bfb7b3c74505ee9c8b8231f9978142cc917333ec3dafcd902340e1bff'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0396_001.markers.yaml, hash: 'sha256:7828e8474af9c6d4445c6b4d53882caef302ffddf4fa1deb06fa976073878f40'}
+  - {seq: 2, role: markers, filename: assets/KR6v0396_002.markers.yaml, hash: 'sha256:78423b6c68fe4e0a5c3ab69e757629f96def2a1bd10ddf13dc401eaddbffba15'}
+  - {seq: 3, role: markers, filename: assets/KR6v0396_003.markers.yaml, hash: 'sha256:803856fd67fb4afa505db50f77571370419575a32046c227e8c81ec3988c0e35'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 61406
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 客堂規約
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-2
+    span:
+    - body
+    - 0
+    - 0
+  label: 目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-3
+    span:
+    - body
+    - 1024
+    - 1024
+  label: 滿期七月初十十一客堂圓各行單職規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-4
+    span:
+    - body
+    - 1536
+    - 1536
+  label: 客堂到七月期頭外來討單進堂規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-5
+    span:
+    - body
+    - 6482
+    - 6482
+  label: 每年八月十六日大請職規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-6
+    span:
+    - body
+    - 9538
+    - 9538
+  label: 客堂當值知客掛單送單法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-7
+    span:
+    - body
+    - 10351
+    - 10351
+  label: 客堂每日輪流當值規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-8
+    span:
+    - body
+    - 10618
+    - 10618
+  label: 客堂招待徃來各界士官護法規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-9
+    span:
+    - body
+    - 11388
+    - 11388
+  label: 客堂值日知客領客拈香過堂拜齋坐香𠫭堂規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-10
+    span:
+    - body
+    - 12498
+    - 12498
+  label: 客堂遇有軍政各界及僧界來賓陪客𠫭觀法則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-11
+    span:
+    - body
+    - 13223
+    - 13223
+  label: 客堂陪僧界諸山長老尊宿及本寺和尚之前輩或諸山方丈來寺規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-12
+    span:
+    - body
+    - 13634
+    - 13634
+  label: 客堂調理內外清眾行單規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-13
+    span:
+    - body
+    - 14158
+    - 14158
+  label: 客堂送客到丈室徃丈室陪客規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-14
+    span:
+    - body
+    - 14489
+    - 14489
+  label: 客堂不得私出外聽經打七應酧經懺及私招徒眾私自化緣等規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-15
+    span:
+    - body
+    - 14844
+    - 14844
+  label: 客堂不得互相爭執及非理責人又中途溜單事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-16
+    span:
+    - body
+    - 15355
+    - 15355
+  label: 客堂遇有班首各執到客堂必殷勤招待不得私造飲食共食規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-17
+    span:
+    - body
+    - 15614
+    - 15614
+  label: 客堂每逢解制結制收挂各牌式及報供菜領人上供規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-18
+    span:
+    - body
+    - 15984
+    - 15984
+  label: 客堂末值老值知客上殿過堂坐香出坡位次規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-19
+    span:
+    - body
+    - 16341
+    - 16341
+  label: 僧值接值交籤過堂事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-20
+    span:
+    - body
+    - 16935
+    - 16935
+  label: 僧值每日上早晚殿規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-21
+    span:
+    - body
+    - 18041
+    - 18041
+  label: 僧值送徃生監坡監浴巡籤巡夜陞座秉拂小𠫭等事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-22
+    span:
+    - body
+    - 19964
+    - 19964
+  label: 滿期七月期頭發單銀規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-23
+    span:
+    - body
+    - 20530
+    - 20530
+  label: 常住各寮不用小价
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-24
+    span:
+    - body
+    - 20784
+    - 20784
+  label: 內外普坡規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-25
+    span:
+    - body
+    - 21024
+    - 21024
+  label: 客堂招待諸山首領清眾送單報飯規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-26
+    span:
+    - body
+    - 21424
+    - 21424
+  label: 衣鉢寮日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-27
+    span:
+    - body
+    - 21843
+    - 21843
+  label: 湯藥寮日行規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-28
+    span:
+    - body
+    - 22480
+    - 22480
+  label: 客堂照客日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-29
+    span:
+    - body
+    - 22792
+    - 22792
+  label: 庫房庫頭日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-30
+    span:
+    - body
+    - 23239
+    - 23239
+  label: 飯頭日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-31
+    span:
+    - body
+    - 24111
+    - 24111
+  label: 菜頭日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-32
+    span:
+    - body
+    - 24978
+    - 24978
+  label: 茶頭日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-33
+    span:
+    - body
+    - 25359
+    - 25359
+  label: 大寮大火日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-34
+    span:
+    - body
+    - 25758
+    - 25758
+  label: 丈室侍者日行規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-35
+    span:
+    - body
+    - 26009
+    - 26009
+  label: 上客堂寮元日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-36
+    span:
+    - body
+    - 26648
+    - 26648
+  label: 雲水堂規約牌式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-37
+    span:
+    - body
+    - 26842
+    - 26842
+  label: 各寮香燈日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-38
+    span:
+    - body
+    - 27127
+    - 27127
+  label: 齋堂行堂日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-39
+    span:
+    - body
+    - 27637
+    - 27637
+  label: 夜巡日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-40
+    span:
+    - body
+    - 28029
+    - 28029
+  label: 打掃日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-41
+    span:
+    - body
+    - 28240
+    - 28240
+  label: 圊頭日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-42
+    span:
+    - body
+    - 28884
+    - 28884
+  label: 大殿鐘頭鼓頭日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-43
+    span:
+    - body
+    - 29858
+    - 29858
+  label: 大小門頭日行規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-44
+    span:
+    - body
+    - 30256
+    - 30256
+  label: 常住腐作寮日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-45
+    span:
+    - body
+    - 30699
+    - 30699
+  label: 常住內外首領大眾上殿規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-46
+    span:
+    - body
+    - 31581
+    - 31581
+  label: 常住內外大眾過堂規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-47
+    span:
+    - body
+    - 32587
+    - 32587
+  label: 外寮坐香與吃放叅規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-48
+    span:
+    - body
+    - 33397
+    - 33397
+  label: 常住永不應酧經懺佛事規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-49
+    span:
+    - body
+    - 34192
+    - 34192
+  label: 本寺圓寂僧眾薦亡佛事規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-50
+    span:
+    - body
+    - 34684
+    - 34684
+  label: 常住內外首眾犯遷單溜單擴假規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-51
+    span:
+    - body
+    - 35589
+    - 35589
+  label: 客堂日行規則本寮牌式共四块
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-52
+    span:
+    - body
+    - 37555
+    - 37555
+  label: 僧值日行規則本寮牌式壹块
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-53
+    span:
+    - body
+    - 38716
+    - 38716
+  label: 常住永不應赴大小經懺及各佛事
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-54
+    span:
+    - body
+    - 38960
+    - 38960
+  label: 大殿朔望日或普佛時不用鐺鉿用鈴鼓代又牌位前不站班規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-55
+    span:
+    - body
+    - 39211
+    - 39211
+  label: 常住除正當粥飯外不得非時食不得同時另食
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-56
+    span:
+    - body
+    - 40030
+    - 40030
+  label: 常住內外首領大眾改三年為一期
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-57
+    span:
+    - body
+    - 40436
+    - 40436
+  label: 每年正月初七永起靜七二個規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-58
+    span:
+    - body
+    - 40742
+    - 40742
+  label: 住持派客庫各首領到諸山應酧規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-59
+    span:
+    - body
+    - 41328
+    - 41328
+  label: 教唱念規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-60
+    span:
+    - body
+    - 42094
+    - 42094
+  label: 每年打七十月十五日貼單陞座起七解七規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-61
+    span:
+    - body
+    - 50597
+    - 50597
+  label: 誦戒法則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-62
+    span:
+    - body
+    - 51145
+    - 51145
+  label: 客堂規約
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-63
+    span:
+    - body
+    - 51900
+    - 51900
+  label: 翻經法則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-64
+    span:
+    - body
+    - 52311
+    - 52311
+  label: 上月台供事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-65
+    span:
+    - body
+    - 52770
+    - 52770
+  label: 臨班查夜規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-66
+    span:
+    - body
+    - 53450
+    - 53450
+  label: 外來饑民或重病人抵寺門外不走或他處死屍私藏寺外事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-67
+    span:
+    - body
+    - 53870
+    - 53870
+  label: 各田有事或寺有事令地保打報告式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-68
+    span:
+    - body
+    - 53959
+    - 53959
+  label: 禪堂添坐點心後香一支
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-69
+    span:
+    - body
+    - 54178
+    - 54178
+  label: 高旻寺為世界最上專門禪宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-70
+    span:
+    - body
+    - 54382
+    - 54382
+  label: 今後過年三天普供改為大殿同供及四聖供規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-71
+    span:
+    - body
+    - 54612
+    - 54612
+  label: 過年初一初二兩天晚二板普佛下殿內外大眾聞梆聲齊到齋堂吃麪規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-72
+    span:
+    - body
+    - 54818
+    - 54818
+  label: 常住請各首領掛牌送位巡寮看單等規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-73
+    span:
+    - body
+    - 56357
+    - 56357
+  label: 四月初八日佛慶壽文疏
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-74
+    span:
+    - body
+    - 56790
+    - 56790
+  label: 禱雨文疏
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-75
+    span:
+    - body
+    - 57298
+    - 57298
+  label: 祈晴文疏
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-76
+    span:
+    - body
+    - 57627
+    - 57627
+  label: 延生文疏
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-77
+    span:
+    - body
+    - 58317
+    - 58317
+  label: 上堂齋佛事及如意齋佛事各規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-78
+    span:
+    - body
+    - 59020
+    - 59020
+  label: 各種牌式寫法及收挂時間規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-79
+    span:
+    - body
+    - 59570
+    - 59570
+  label: 供普佛牌位式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-80
+    span:
+    - body
+    - 59700
+    - 59700
+  label: 外來送常住禮物與散齋襯各事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0396_B_001-mulu-81
+    span:
+    - body
+    - 60268
+    - 60268
+  label: 各寮首領行單公務規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-juan-start
+    span:
+    - body
+    - 0
+    - 51462
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 庫房規約
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-2
+    span:
+    - body
+    - 0
+    - 0
+  label: 目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-3
+    span:
+    - body
+    - 1663
+    - 1663
+  label: 每年夏秋兩季上田收租規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-4
+    span:
+    - body
+    - 3588
+    - 3588
+  label: 庫房夏秋佃戶請看各田著苗規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-5
+    span:
+    - body
+    - 4027
+    - 4027
+  label: 庫房管各佃夏秋租簿規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-6
+    span:
+    - body
+    - 4357
+    - 4357
+  label: 庫房管賬執事規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-7
+    span:
+    - body
+    - 4803
+    - 4803
+  label: 每年庫房辦儀徵春修及發各處春修欵規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-8
+    span:
+    - body
+    - 5532
+    - 5532
+  label: 庫房管小工規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-9
+    span:
+    - body
+    - 6044
+    - 6044
+  label: 庫房監各匠人做工規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-10
+    span:
+    - body
+    - 6538
+    - 6538
+  label: 庫房管碾坊收晒粮食規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-11
+    span:
+    - body
+    - 7173
+    - 7173
+  label: 庫房管園田與菜醃菜法夯柴火規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-12
+    span:
+    - body
+    - 8075
+    - 8075
+  label: 庫房照應牲畜及收放水草調治牛羊規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-13
+    span:
+    - body
+    - 8637
+    - 8637
+  label: 庫房不得將寺物私借寺外及輪流巡查規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-14
+    span:
+    - body
+    - 9355
+    - 9355
+  label: 庫房買賣各物件及收檢各用具規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-15
+    span:
+    - body
+    - 9834
+    - 9834
+  label: 庫房管賬人招待來賓各佃及報飯規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-16
+    span:
+    - body
+    - 10478
+    - 10478
+  label: 禪堂七期養息香開靜在堂吃乾飯規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-17
+    span:
+    - body
+    - 10949
+    - 10949
+  label: 禪堂七期晚六支香開靜在堂吃稀飯規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-18
+    span:
+    - body
+    - 11266
+    - 11266
+  label: 庫房監收規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-19
+    span:
+    - body
+    - 11497
+    - 11497
+  label: 本寺瓦木篾雕漆篐各匠工作規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-20
+    span:
+    - body
+    - 12245
+    - 12245
+  label: 庫房日行規則本寮牌式十块
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-21
+    span:
+    - body
+    - 13663
+    - 13663
+  label: 儀徵牛車各料尺碼規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-22
+    span:
+    - body
+    - 14181
+    - 14181
+  label: 儀徵脚車料
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-23
+    span:
+    - body
+    - 14288
+    - 14288
+  label: 實應脚車料
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-24
+    span:
+    - body
+    - 14553
+    - 14553
+  label: 柴洲規則另有畫圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-25
+    span:
+    - body
+    - 15292
+    - 15292
+  label: 臨班查夜規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-26
+    span:
+    - body
+    - 15971
+    - 15971
+  label: 江都佃領式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-27
+    span:
+    - body
+    - 16319
+    - 16319
+  label: 江都暫種式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-28
+    span:
+    - body
+    - 16528
+    - 16528
+  label: 江都吐退式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-29
+    span:
+    - body
+    - 16738
+    - 16738
+  label: 儀徵承攬式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-30
+    span:
+    - body
+    - 17081
+    - 17081
+  label: 儀徵縣暫領式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-31
+    span:
+    - body
+    - 17354
+    - 17354
+  label: 儀徵吐退式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-32
+    span:
+    - body
+    - 17576
+    - 17576
+  label: 寶應吐退式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-33
+    span:
+    - body
+    - 17778
+    - 17778
+  label: 普通推粮式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-34
+    span:
+    - body
+    - 17844
+    - 17844
+  label: 普通足備清價式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-35
+    span:
+    - body
+    - 17906
+    - 17906
+  label: 寶應承攬式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-36
+    span:
+    - body
+    - 18276
+    - 18276
+  label: 寶應暫領式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-37
+    span:
+    - body
+    - 18604
+    - 18604
+  label: 武進縣奔牛田承種紙式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-38
+    span:
+    - body
+    - 18821
+    - 18821
+  label: 佃人欠租筆㨿式其一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-39
+    span:
+    - body
+    - 18903
+    - 18903
+  label: 佃人欠租筆㨿式其二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-40
+    span:
+    - body
+    - 18976
+    - 18976
+  label: 佃人欠租筆㨿式其三
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-41
+    span:
+    - body
+    - 19070
+    - 19070
+  label: 佃人改過式其一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-42
+    span:
+    - body
+    - 19223
+    - 19223
+  label: 佃人改過式其二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-43
+    span:
+    - body
+    - 19360
+    - 19360
+  label: 普通諭知單式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-44
+    span:
+    - body
+    - 19544
+    - 19544
+  label: 革佃出倉式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-45
+    span:
+    - body
+    - 19643
+    - 19643
+  label: 革佃出庄式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-46
+    span:
+    - body
+    - 19772
+    - 19772
+  label: 革地保式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-47
+    span:
+    - body
+    - 19922
+    - 19922
+  label: 釘田收田牌式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-48
+    span:
+    - body
+    - 20005
+    - 20005
+  label: 封佃大門式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-49
+    span:
+    - body
+    - 20077
+    - 20077
+  label: 遇有惡佃男女蜂擁來寺攬擾事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-50
+    span:
+    - body
+    - 20345
+    - 20345
+  label: 辦春修規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-51
+    span:
+    - body
+    - 21115
+    - 21115
+  label: 外來餓民或重病人抵寺門外不走或他處死屍私藏寺外事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-52
+    span:
+    - body
+    - 21535
+    - 21535
+  label: 各田有事或寺有事令地保打報告式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-53
+    span:
+    - body
+    - 21624
+    - 21624
+  label: 常住內外每日食油鹽數量事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-54
+    span:
+    - body
+    - 22290
+    - 22290
+  label: 夯柴挑水出糞油盆桶各規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-55
+    span:
+    - body
+    - 22798
+    - 22798
+  label: 常住永不應赴大小經懺及各佛事
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-56
+    span:
+    - body
+    - 23043
+    - 23043
+  label: 過年初一初二兩天晚二板普佛下殿內外大眾聞梆聲齊到齋堂吃󳫹規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-57
+    span:
+    - body
+    - 23245
+    - 23245
+  label: 遇有歹人白天來寺規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-58
+    span:
+    - body
+    - 23695
+    - 23695
+  label: 遇有夜間歹人進寺事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-59
+    span:
+    - body
+    - 24091
+    - 24091
+  label: 高旻下院慈雲庵倉房規約
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-60
+    span:
+    - body
+    - 25151
+    - 25151
+  label: 高旻寺下院慈雲庵庄房規約
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-61
+    span:
+    - body
+    - 25454
+    - 25454
+  label: 禪堂冬夏永遠放叅規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-62
+    span:
+    - body
+    - 26107
+    - 26107
+  label: 小工規約
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-63
+    span:
+    - body
+    - 26757
+    - 26757
+  label: 計開冬天供眾舊例一二三元不供腐菜只供漿粥
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-64
+    span:
+    - body
+    - 27437
+    - 27437
+  label: 計開夏天供眾舊例一二元不供腐菜只供漿粥
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-65
+    span:
+    - body
+    - 28285
+    - 28285
+  label: 堂中挑水規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-66
+    span:
+    - body
+    - 28521
+    - 28521
+  label: 住持請董事議租儀式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-67
+    span:
+    - body
+    - 28577
+    - 28577
+  label: 常住永不應酧經懺佛事規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-68
+    span:
+    - body
+    - 29371
+    - 29371
+  label: 外寮坐香與喫放𠫭規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-69
+    span:
+    - body
+    - 30180
+    - 30180
+  label: 常住內外大眾過堂規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-70
+    span:
+    - body
+    - 31185
+    - 31185
+  label: 常住內外首眾犯遷單溜單擴假規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-71
+    span:
+    - body
+    - 32092
+    - 32092
+  label: 常住內外首領大眾上殿規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-72
+    span:
+    - body
+    - 32976
+    - 32976
+  label: 庫房庫頭日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-73
+    span:
+    - body
+    - 33423
+    - 33423
+  label: 常住腐作寮日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-74
+    span:
+    - body
+    - 33865
+    - 33865
+  label: 寺內僧俗人不准到揚子橋三义河各村鎮
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-75
+    span:
+    - body
+    - 34119
+    - 34119
+  label: 常住各寮不用小价事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-76
+    span:
+    - body
+    - 34375
+    - 34375
+  label: 常住內外首領大眾改三年為一期
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-77
+    span:
+    - body
+    - 34781
+    - 34781
+  label: 每年正月初七日永起靜七二個規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-78
+    span:
+    - body
+    - 35088
+    - 35088
+  label: 每年十月十五日至次年正月初七日起七後七期中不吃小食規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-79
+    span:
+    - body
+    - 35551
+    - 35551
+  label: 內外諸師書信往返必由住持檢閱後方許送交規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-80
+    span:
+    - body
+    - 36062
+    - 36062
+  label: 庫房不得私出外聽經打七應酧經懺及私招徒眾私自化緣等規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-81
+    span:
+    - body
+    - 36417
+    - 36417
+  label: 庫房規約
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-82
+    span:
+    - body
+    - 36947
+    - 36947
+  label: 早晚殿常年恒規
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-83
+    span:
+    - body
+    - 37290
+    - 37290
+  label: 承包春修筆帖監生莊
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-84
+    span:
+    - body
+    - 37591
+    - 37591
+  label: 承包春修筆貼孫家集
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-85
+    span:
+    - body
+    - 37926
+    - 37926
+  label: 承包春修筆帖豐庄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-86
+    span:
+    - body
+    - 38184
+    - 38184
+  label: 承包春修筆帖汪庄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-87
+    span:
+    - body
+    - 38544
+    - 38544
+  label: 承包春修筆貼七仙塘
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-88
+    span:
+    - body
+    - 38893
+    - 38893
+  label: 承包春修筆帖蒜里庄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-89
+    span:
+    - body
+    - 39210
+    - 39210
+  label: 承包春修筆帖岳家陽
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-90
+    span:
+    - body
+    - 39551
+    - 39551
+  label: 畢家庄春修每畝額包洋壹角
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-91
+    span:
+    - body
+    - 39681
+    - 39681
+  label: 春修筆帖章程
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-92
+    span:
+    - body
+    - 39764
+    - 39764
+  label: 三叉河河北租簿（七仙塘藍生庄張家庄蘇家庄）馬家圩　各田收租倉規
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-93
+    span:
+    - body
+    - 40547
+    - 40547
+  label: 三叉河東西南北租簿汪家庄岳家蕩沈後庄陳家集畢家庄趙家庄　各田收租倉規
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-94
+    span:
+    - body
+    - 41247
+    - 41247
+  label: 朴樹灣豐庄租簿　各田收租倉規
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-95
+    span:
+    - body
+    - 42042
+    - 42042
+  label: 高寶租簿　各田收租倉規
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-96
+    span:
+    - body
+    - 42287
+    - 42287
+  label: 各佃領車軸及脚車存根㨿式
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-97
+    span:
+    - body
+    - 43345
+    - 43345
+  label: 高旻下院慈雲庵水田車軸章程
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-98
+    span:
+    - body
+    - 44508
+    - 44508
+  label: 儀徵租簿　各田收租倉規
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-99
+    span:
+    - body
+    - 45596
+    - 45596
+  label: 立禁條事
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-100
+    span:
+    - body
+    - 45710
+    - 45710
+  label: 又禁
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-101
+    span:
+    - body
+    - 45894
+    - 45894
+  label: 倉例規則附抄庄頭包飯原㨿
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-102
+    span:
+    - body
+    - 46486
+    - 46486
+  label: 車規
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-103
+    span:
+    - body
+    - 46816
+    - 46816
+  label: 帶子溝租簿　各田收租倉規
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-104
+    span:
+    - body
+    - 47721
+    - 47721
+  label: 額算夏秋季共脚斗小麥四拾六担四斗二升二合五勺秈稻壹百九十八担捌斗參升
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-105
+    span:
+    - body
+    - 47800
+    - 47800
+  label: 水田每畝扣除秧池小麥弍升
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-106
+    span:
+    - body
+    - 47938
+    - 47938
+  label: 奔牛租簿　奔牛田務清規
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-107
+    span:
+    - body
+    - 48281
+    - 48281
+  label: 通信式　常州奔牛董墅鎮　高旻寺天祖塔院交
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-108
+    span:
+    - body
+    - 48545
+    - 48545
+  label: 重建維揚三岔河高旻禪寺天祖塔院碑記
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-109
+    span:
+    - body
+    - 49296
+    - 49296
+  label: 上方縣龍潭東陽鎮龍潭江乘鄉田佃總謄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-110
+    span:
+    - body
+    - 49471
+    - 49471
+  label: 句容縣下蜀街下蜀鎮高旻塔院南寺田山謄錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-111
+    span:
+    - body
+    - 49631
+    - 49631
+  label: 南寺東廂房後面永杜後累碑文
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-112
+    span:
+    - body
+    - 50129
+    - 50129
+  label: 鎮江縣三茅宮萬家庄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-113
+    span:
+    - body
+    - 50270
+    - 50270
+  label: 鎮江縣七里甸
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-114
+    span:
+    - body
+    - 50355
+    - 50355
+  label: 江都縣三岔河寺基
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-115
+    span:
+    - body
+    - 50372
+    - 50372
+  label: 儀徵永定洲蘆柴田
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0396_B_002-mulu-116
+    span:
+    - body
+    - 50390
+    - 50390
+  label: 各寮首領行單公務規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-juan-start
+    span:
+    - body
+    - 0
+    - 83327
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 禪堂規約
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-2
+    span:
+    - body
+    - 0
+    - 0
+  label: 目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-3
+    span:
+    - body
+    - 1544
+    - 1544
+  label: 禪堂眾班首日行規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-4
+    span:
+    - body
+    - 2035
+    - 2035
+  label: 班首寮日行規則本寮牌式共六塊
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-5
+    span:
+    - body
+    - 2845
+    - 2845
+  label: 維那日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-6
+    span:
+    - body
+    - 3226
+    - 3226
+  label: 維那日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-7
+    span:
+    - body
+    - 6086
+    - 6086
+  label: 維那日行規則本寮牌式只一块
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-8
+    span:
+    - body
+    - 7410
+    - 7410
+  label: 禪堂期頭大進堂規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-9
+    span:
+    - body
+    - 10169
+    - 10169
+  label: 每年禪堂九月十四日洗澡後演監香規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-10
+    span:
+    - body
+    - 12733
+    - 12733
+  label: 每年九月十五日午板香開靜演起字規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-11
+    span:
+    - body
+    - 15251
+    - 15251
+  label: 早晚殿常年恒規
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-12
+    span:
+    - body
+    - 15615
+    - 15615
+  label: 禪堂交規矩法則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-13
+    span:
+    - body
+    - 23488
+    - 23488
+  label: 古傳宗旨
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-14
+    span:
+    - body
+    - 23660
+    - 23660
+  label: 禪堂添坐點心後香一支
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-15
+    span:
+    - body
+    - 23876
+    - 23876
+  label: 維那寮不得私收僧俗人放叅錢及置衣服被欵項與小食錢等規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-16
+    span:
+    - body
+    - 24045
+    - 24045
+  label: 大殿朔望或普佛時不用鐺鉿用鈴鼓代又牌位前不站班規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-17
+    span:
+    - body
+    - 24295
+    - 24295
+  label: 禪堂如意寮盡夜不熄燈火
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-18
+    span:
+    - body
+    - 24503
+    - 24503
+  label: 每年十二月三十日晚普佛下殿到禪堂喫普茶一次
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-19
+    span:
+    - body
+    - 24693
+    - 24693
+  label: 每年元旦日早粥回堂禪堂大眾上廣單止靜放養息事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-20
+    span:
+    - body
+    - 24921
+    - 24921
+  label: 送灶規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-21
+    span:
+    - body
+    - 25320
+    - 25320
+  label: 坐香法器規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-22
+    span:
+    - body
+    - 25808
+    - 25808
+  label: 班首輪流公事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-23
+    span:
+    - body
+    - 26045
+    - 26045
+  label: 調香法則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-24
+    span:
+    - body
+    - 26738
+    - 26738
+  label: 禪堂衣被放叅小食概歸常住供給規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-25
+    span:
+    - body
+    - 26895
+    - 26895
+  label: 四季定香式
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-26
+    span:
+    - body
+    - 26985
+    - 26985
+  label: 恒規法則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-27
+    span:
+    - body
+    - 27234
+    - 27234
+  label: 秉拂舉火入塔及小叅法則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-28
+    span:
+    - body
+    - 28145
+    - 28145
+  label: 棒喝門庭規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-29
+    span:
+    - body
+    - 28458
+    - 28458
+  label: 禪堂冬夏永遠放叅規則牌式
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-30
+    span:
+    - body
+    - 29112
+    - 29112
+  label: 禪堂七打畢大解七規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-31
+    span:
+    - body
+    - 30063
+    - 30063
+  label: 禪堂雙班雙行正當值日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-32
+    span:
+    - body
+    - 34312
+    - 34312
+  label: 禪堂雙班雙行副當值及末當值日行事則附監值寮過二堂位次規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-33
+    span:
+    - body
+    - 34746
+    - 34746
+  label: 禪堂雙班雙行正監值日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-34
+    span:
+    - body
+    - 37646
+    - 37646
+  label: 禪堂雙班雙行副監值及末監值日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-35
+    span:
+    - body
+    - 37967
+    - 37967
+  label: 禪堂雙班雙行正巡香日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-36
+    span:
+    - body
+    - 40690
+    - 40690
+  label: 禪堂雙班雙行副巡香及末巡香日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-37
+    span:
+    - body
+    - 41344
+    - 41344
+  label: 禪堂雙班雙行正敬香日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-38
+    span:
+    - body
+    - 43502
+    - 43502
+  label: 禪堂雙班雙行副散香及末散香日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-39
+    span:
+    - body
+    - 49095
+    - 49095
+  label: 夏天單班單行副當值及末當值日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-40
+    span:
+    - body
+    - 49836
+    - 49836
+  label: 夏天單班單行正散香日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-41
+    span:
+    - body
+    - 54201
+    - 54201
+  label: 夏天單班單行副散香及末散香日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-42
+    span:
+    - body
+    - 55129
+    - 55129
+  label: 夏天單班單行正悅眾日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-43
+    span:
+    - body
+    - 57649
+    - 57649
+  label: 夏天單班單行副悅眾及末悅眾日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-44
+    span:
+    - body
+    - 58558
+    - 58558
+  label: 禪堂正副侍者日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-45
+    span:
+    - body
+    - 59322
+    - 59322
+  label: 夏天單班單行香燈日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-46
+    span:
+    - body
+    - 61092
+    - 61092
+  label: 夏天單班單行司水日行事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-47
+    span:
+    - body
+    - 62276
+    - 62276
+  label: 從六月初四日起堂外吃放𠫭上普佛殿事則六月初一初二初三三天上普佛殿與平時普佛殿同
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-48
+    span:
+    - body
+    - 65581
+    - 65581
+  label: 堂中大小架房告假銷假規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-49
+    span:
+    - body
+    - 66422
+    - 66422
+  label: 堂中剃頭規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-50
+    span:
+    - body
+    - 66741
+    - 66741
+  label: 堂中洗澡規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-51
+    span:
+    - body
+    - 67181
+    - 67181
+  label: 堂中挑水規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-52
+    span:
+    - body
+    - 67417
+    - 67417
+  label: 堂中位子上下規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-53
+    span:
+    - body
+    - 67618
+    - 67618
+  label: 禪堂每日早粥回堂嚼楊枝一次規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-54
+    span:
+    - body
+    - 67871
+    - 67871
+  label: 堂中入室規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-55
+    span:
+    - body
+    - 68601
+    - 68601
+  label: 禪堂加香規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-56
+    span:
+    - body
+    - 69401
+    - 69401
+  label: 嚴坐靜香法則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-57
+    span:
+    - body
+    - 69691
+    - 69691
+  label: 禪堂經行假規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-58
+    span:
+    - body
+    - 69805
+    - 69805
+  label: 居止法則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-59
+    span:
+    - body
+    - 69901
+    - 69901
+  label: 坐香法則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-60
+    span:
+    - body
+    - 70125
+    - 70125
+  label: 殿假規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-61
+    span:
+    - body
+    - 70318
+    - 70318
+  label: 請開示法則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-62
+    span:
+    - body
+    - 70649
+    - 70649
+  label: 堂中圓禮法則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-63
+    span:
+    - body
+    - 70822
+    - 70822
+  label: 拿鉗椎法則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-64
+    span:
+    - body
+    - 71155
+    - 71155
+  label: 堂中稱呼與禮節規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-65
+    span:
+    - body
+    - 71646
+    - 71646
+  label: 上月台供事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-66
+    span:
+    - body
+    - 72105
+    - 72105
+  label: 坡假規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-67
+    span:
+    - body
+    - 72255
+    - 72255
+  label: 縫補假規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-68
+    span:
+    - body
+    - 72431
+    - 72431
+  label: 堂中出入徃返規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-69
+    span:
+    - body
+    - 72614
+    - 72614
+  label: 內外普坡規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-70
+    span:
+    - body
+    - 72811
+    - 72811
+  label: 起香收拾過年用具事則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-71
+    span:
+    - body
+    - 73229
+    - 73229
+  label: 報坡規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-72
+    span:
+    - body
+    - 73467
+    - 73467
+  label: 發衣單被条規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-73
+    span:
+    - body
+    - 73620
+    - 73620
+  label: 單假規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-74
+    span:
+    - body
+    - 73848
+    - 73848
+  label: 廣單上下規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-75
+    span:
+    - body
+    - 74202
+    - 74202
+  label: 坐香時穿脫衣服規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-76
+    span:
+    - body
+    - 74362
+    - 74362
+  label: 冬夏洗澡規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-77
+    span:
+    - body
+    - 75007
+    - 75007
+  label: 每年十月十五日至次年正月初七日起七後七期中不喫小食規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-78
+    span:
+    - body
+    - 75467
+    - 75467
+  label: 堂中洗衣服規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-79
+    span:
+    - body
+    - 76052
+    - 76052
+  label: 如意寮規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-80
+    span:
+    - body
+    - 76233
+    - 76233
+  label: 禪堂香假規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-81
+    span:
+    - body
+    - 76502
+    - 76502
+  label: 病假規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-82
+    span:
+    - body
+    - 77192
+    - 77192
+  label: 臥寢法則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-83
+    span:
+    - body
+    - 77362
+    - 77362
+  label: 行香法則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-84
+    span:
+    - body
+    - 77476
+    - 77476
+  label: 夏天換季各規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-85
+    span:
+    - body
+    - 78414
+    - 78414
+  label: 冬天換季規
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-86
+    span:
+    - body
+    - 78864
+    - 78864
+  label: 禪堂分單規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-87
+    span:
+    - body
+    - 79543
+    - 79543
+  label: 堂中扯放簾子規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-88
+    span:
+    - body
+    - 79741
+    - 79741
+  label: 禪堂拿心板規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-89
+    span:
+    - body
+    - 79964
+    - 79964
+  label: 堂中扇小扇子規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-90
+    span:
+    - body
+    - 80299
+    - 80299
+  label: 堂中打大扇子規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-91
+    span:
+    - body
+    - 80749
+    - 80749
+  label: 禪堂做蚊煙規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-92
+    span:
+    - body
+    - 80895
+    - 80895
+  label: 禪堂點蚊烟規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-93
+    span:
+    - body
+    - 81111
+    - 81111
+  label: 晒草鞋規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-94
+    span:
+    - body
+    - 81370
+    - 81370
+  label: 堂中穿脫衣袍鞋襪規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-95
+    span:
+    - body
+    - 81536
+    - 81536
+  label: 去各寮假規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-96
+    span:
+    - body
+    - 81822
+    - 81822
+  label: 每年過年到三十日晚事畢養息不得到大殿及各處燃香規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-97
+    span:
+    - body
+    - 82085
+    - 82085
+  label: 堂中依序請益規則
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0396_B_003-mulu-98
+    span:
+    - body
+    - 82255
+    - 82255
+  label: 各寮首領行單公務規則
+  type: mulu
+  level: 1
+hash: sha256:57797e8fc593e731c2bb3c0f2dfba75f61b9e3fc3379b1be5195c0ec0c070003
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
