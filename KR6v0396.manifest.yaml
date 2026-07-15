@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0396/v1
 canonical_location: https://kanripo.org/bkk/KR6v0396/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 高旻寺規約
   source:
@@ -18,13 +18,13 @@ editions:
 - short: B
 assets:
   parts:
-  - {seq: 1, filename: KR6v0396_001.yaml, hash: 'sha256:12eafda03961e27197a70c1d7950a146e2eda6caa6ef832b947b1773cda3f423'}
-  - {seq: 2, filename: KR6v0396_002.yaml, hash: 'sha256:2b34dd26e526182fd2b78c87c1986a2adf37ee3b9a12d335c74fcc02885e1dbf'}
-  - {seq: 3, filename: KR6v0396_003.yaml, hash: 'sha256:2f624d0a8eb9515dc84d7ffc2f4a17550aa81eee499a789d694ddac1385ec367'}
+  - {seq: 1, filename: KR6v0396_001.yaml, hash: 'sha256:93586d307885d222178db261a0a9487466800020f1b32e39bd85220527c6cd1a'}
+  - {seq: 2, filename: KR6v0396_002.yaml, hash: 'sha256:cc889a0fe8695697ce82c3508855bc45040aaf16a1cb0a0db5f2215401b42028'}
+  - {seq: 3, filename: KR6v0396_003.yaml, hash: 'sha256:ff0184ccca33f916f08c9db8523b81ec464e7a429fefcfed6ac326b02346e787'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0396_001.markers.yaml, hash: 'sha256:39cd3389dde6f982b528e49e8aa39db32724c52906d6084cde3306b8715b6329'}
-  - {seq: 2, role: markers, filename: assets/KR6v0396_002.markers.yaml, hash: 'sha256:75bac4e8d8bf0723c393a66f30f32e2f7fad4f15f5435fa74f8a802c030f36b9'}
-  - {seq: 3, role: markers, filename: assets/KR6v0396_003.markers.yaml, hash: 'sha256:6869a6ca48a4b5927d61ec5c9d3e405bed4f7c04add1b8efba82606110a50c23'}
+  - {seq: 1, role: markers, filename: assets/KR6v0396_001.markers.yaml, hash: 'sha256:80b77734b9f1f834ef9b41d9659fc9b9e18ed18f3121c084e1fac570015c7bdd'}
+  - {seq: 2, role: markers, filename: assets/KR6v0396_002.markers.yaml, hash: 'sha256:b5fa03a73645f1c5f8a536b716310a113818b0da5fd2d119e2336c00400707f1'}
+  - {seq: 3, role: markers, filename: assets/KR6v0396_003.markers.yaml, hash: 'sha256:37bbdf8745cdca4343dfe3fa9b1e8ef58be854a9474200d32cbe3a168016c11a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -3006,4 +3006,7 @@ table_of_contents:
   label: 各寮首領行單公務規則
   type: mulu
   level: 1
-hash: sha256:c463cb9c9e6718dab2db3c4e6fe468f90d10709e381c99a98b2c385b2cab8f9b
+hash: sha256:313637be157b6cc381028b9f6a9933bb0f2ebd448f038a7987ecfe053d9977fe
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
